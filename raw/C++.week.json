@@ -8,9 +8,9 @@
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 5658,
-        "fork": 1046,
-        "currentPeriodStars": 2308,
+        "stars": 5946,
+        "fork": 1084,
+        "currentPeriodStars": 2859,
         "builtBy": [
             {
                 "href": "https://github.com/jesdga95",
@@ -48,9 +48,9 @@
         "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 59774,
-        "fork": 6906,
-        "currentPeriodStars": 8593,
+        "stars": 60362,
+        "fork": 6963,
+        "currentPeriodStars": 9398,
         "builtBy": [
             {
                 "href": "https://github.com/Niko1221",
@@ -88,9 +88,9 @@
         "description": "Bitcoin Core integration/staging tree",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 92320,
-        "fork": 39880,
-        "currentPeriodStars": 1541,
+        "stars": 92349,
+        "fork": 39883,
+        "currentPeriodStars": 1566,
         "builtBy": [
             {
                 "href": "https://github.com/laanwj",
@@ -120,6 +120,46 @@
         ]
     },
     {
+        "author": "incoai",
+        "name": "splash",
+        "avatar": "https://github.com/incoai.png",
+        "sponsor": null,
+        "url": "https://github.com/incoai/splash",
+        "description": "A local inference engine for Apple silicon, built around the model.",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 3941,
+        "fork": 392,
+        "currentPeriodStars": 686,
+        "builtBy": [
+            {
+                "href": "https://github.com/jianc99",
+                "avatar": "https://avatars.githubusercontent.com/u/141193260?s=40&v=4",
+                "username": "jianc99"
+            },
+            {
+                "href": "https://github.com/claude",
+                "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+                "username": "claude"
+            },
+            {
+                "href": "https://github.com/zhijian-liu",
+                "avatar": "https://avatars.githubusercontent.com/u/5782437?s=40&v=4",
+                "username": "zhijian-liu"
+            },
+            {
+                "href": "https://github.com/linson007",
+                "avatar": "https://avatars.githubusercontent.com/u/3253044?s=40&v=4",
+                "username": "linson007"
+            },
+            {
+                "href": "https://github.com/liang2kl",
+                "avatar": "https://avatars.githubusercontent.com/u/50020539?s=40&v=4",
+                "username": "liang2kl"
+            }
+        ]
+    },
+    {
         "author": "kunkundi",
         "name": "crossdesk",
         "avatar": "https://github.com/kunkundi.png",
@@ -128,9 +168,9 @@
         "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 13302,
-        "fork": 1453,
-        "currentPeriodStars": 2241,
+        "stars": 13430,
+        "fork": 1469,
+        "currentPeriodStars": 1968,
         "builtBy": [
             {
                 "href": "https://github.com/kunkundi",
@@ -168,9 +208,9 @@
         "description": "A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 2256,
-        "fork": 190,
-        "currentPeriodStars": 243,
+        "stars": 2270,
+        "fork": 191,
+        "currentPeriodStars": 244,
         "builtBy": [
             {
                 "href": "https://github.com/Ly-sec",
@@ -200,286 +240,6 @@
         ]
     },
     {
-        "author": "incoai",
-        "name": "splash",
-        "avatar": "https://github.com/incoai.png",
-        "sponsor": null,
-        "url": "https://github.com/incoai/splash",
-        "description": "A local inference engine for Apple silicon, built around the model.",
-        "language": "C++",
-        "languageColor": "#f34b7d",
-        "stars": 3867,
-        "fork": 381,
-        "currentPeriodStars": 607,
-        "builtBy": [
-            {
-                "href": "https://github.com/jianc99",
-                "avatar": "https://avatars.githubusercontent.com/u/141193260?s=40&v=4",
-                "username": "jianc99"
-            },
-            {
-                "href": "https://github.com/claude",
-                "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-                "username": "claude"
-            },
-            {
-                "href": "https://github.com/zhijian-liu",
-                "avatar": "https://avatars.githubusercontent.com/u/5782437?s=40&v=4",
-                "username": "zhijian-liu"
-            },
-            {
-                "href": "https://github.com/linson007",
-                "avatar": "https://avatars.githubusercontent.com/u/3253044?s=40&v=4",
-                "username": "linson007"
-            },
-            {
-                "href": "https://github.com/liang2kl",
-                "avatar": "https://avatars.githubusercontent.com/u/50020539?s=40&v=4",
-                "username": "liang2kl"
-            }
-        ]
-    },
-    {
-        "author": "Helldez",
-        "name": "BigMoeOnEdge",
-        "avatar": "https://github.com/Helldez.png",
-        "sponsor": null,
-        "url": "https://github.com/Helldez/BigMoeOnEdge",
-        "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
-        "language": "C++",
-        "languageColor": "#f34b7d",
-        "stars": 1522,
-        "fork": 154,
-        "currentPeriodStars": 188,
-        "builtBy": [
-            {
-                "href": "https://github.com/Helldez",
-                "avatar": "https://avatars.githubusercontent.com/u/74499579?s=40&v=4",
-                "username": "Helldez"
-            },
-            {
-                "href": "https://github.com/gjjkbssg",
-                "avatar": "https://avatars.githubusercontent.com/u/74439300?s=40&v=4",
-                "username": "gjjkbssg"
-            },
-            {
-                "href": "https://github.com/pt7777",
-                "avatar": "https://avatars.githubusercontent.com/u/118309133?s=40&v=4",
-                "username": "pt7777"
-            },
-            {
-                "href": "https://github.com/apps/dependabot",
-                "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-                "username": "apps/dependabot"
-            },
-            {
-                "href": "https://github.com/Kishlay-notabot",
-                "avatar": "https://avatars.githubusercontent.com/u/67735128?s=40&v=4",
-                "username": "Kishlay-notabot"
-            }
-        ]
-    },
-    {
-        "author": "ggml-org",
-        "name": "llama.cpp",
-        "avatar": "https://github.com/ggml-org.png",
-        "sponsor": null,
-        "url": "https://github.com/ggml-org/llama.cpp",
-        "description": "LLM inference in C/C++",
-        "language": "C++",
-        "languageColor": "#f34b7d",
-        "stars": 138633,
-        "fork": 26978,
-        "currentPeriodStars": 1596,
-        "builtBy": [
-            {
-                "href": "https://github.com/ggerganov",
-                "avatar": "https://avatars.githubusercontent.com/u/1991296?s=40&v=4",
-                "username": "ggerganov"
-            },
-            {
-                "href": "https://github.com/ngxson",
-                "avatar": "https://avatars.githubusercontent.com/u/7702203?s=40&v=4",
-                "username": "ngxson"
-            },
-            {
-                "href": "https://github.com/CISC",
-                "avatar": "https://avatars.githubusercontent.com/u/1629204?s=40&v=4",
-                "username": "CISC"
-            },
-            {
-                "href": "https://github.com/JohannesGaessler",
-                "avatar": "https://avatars.githubusercontent.com/u/18492268?s=40&v=4",
-                "username": "JohannesGaessler"
-            },
-            {
-                "href": "https://github.com/slaren",
-                "avatar": "https://avatars.githubusercontent.com/u/2141330?s=40&v=4",
-                "username": "slaren"
-            }
-        ]
-    },
-    {
-        "author": "zeux",
-        "name": "meshoptimizer",
-        "avatar": "https://github.com/zeux.png",
-        "sponsor": null,
-        "url": "https://github.com/zeux/meshoptimizer",
-        "description": "Mesh optimization library that makes meshes smaller and faster to render",
-        "language": "C++",
-        "languageColor": "#f34b7d",
-        "stars": 9441,
-        "fork": 832,
-        "currentPeriodStars": 366,
-        "builtBy": [
-            {
-                "href": "https://github.com/zeux",
-                "avatar": "https://avatars.githubusercontent.com/u/1106629?s=40&v=4",
-                "username": "zeux"
-            },
-            {
-                "href": "https://github.com/mosra",
-                "avatar": "https://avatars.githubusercontent.com/u/344828?s=40&v=4",
-                "username": "mosra"
-            },
-            {
-                "href": "https://github.com/corporateshark",
-                "avatar": "https://avatars.githubusercontent.com/u/2510143?s=40&v=4",
-                "username": "corporateshark"
-            },
-            {
-                "href": "https://github.com/dtrebilco",
-                "avatar": "https://avatars.githubusercontent.com/u/7506147?s=40&v=4",
-                "username": "dtrebilco"
-            },
-            {
-                "href": "https://github.com/l0calh05t",
-                "avatar": "https://avatars.githubusercontent.com/u/1749069?s=40&v=4",
-                "username": "l0calh05t"
-            }
-        ]
-    },
-    {
-        "author": "official-stockfish",
-        "name": "Stockfish",
-        "avatar": "https://github.com/official-stockfish.png",
-        "sponsor": null,
-        "url": "https://github.com/official-stockfish/Stockfish",
-        "description": "A free and strong UCI chess engine",
-        "language": "C++",
-        "languageColor": "#f34b7d",
-        "stars": 17713,
-        "fork": 3242,
-        "currentPeriodStars": 125,
-        "builtBy": [
-            {
-                "href": "https://github.com/mcostalba",
-                "avatar": "https://avatars.githubusercontent.com/u/1099265?s=40&v=4",
-                "username": "mcostalba"
-            },
-            {
-                "href": "https://github.com/vondele",
-                "avatar": "https://avatars.githubusercontent.com/u/4202567?s=40&v=4",
-                "username": "vondele"
-            },
-            {
-                "href": "https://github.com/FauziAkram",
-                "avatar": "https://avatars.githubusercontent.com/u/11150271?s=40&v=4",
-                "username": "FauziAkram"
-            },
-            {
-                "href": "https://github.com/snicolet",
-                "avatar": "https://avatars.githubusercontent.com/u/6761856?s=40&v=4",
-                "username": "snicolet"
-            },
-            {
-                "href": "https://github.com/Disservin",
-                "avatar": "https://avatars.githubusercontent.com/u/45608332?s=40&v=4",
-                "username": "Disservin"
-            }
-        ]
-    },
-    {
-        "author": "throneproj",
-        "name": "Throne",
-        "avatar": "https://github.com/throneproj.png",
-        "sponsor": null,
-        "url": "https://github.com/throneproj/Throne",
-        "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-        "language": "C++",
-        "languageColor": "#f34b7d",
-        "stars": 8819,
-        "fork": 609,
-        "currentPeriodStars": 355,
-        "builtBy": [
-            {
-                "href": "https://github.com/Mahdi-zarei",
-                "avatar": "https://avatars.githubusercontent.com/u/80265960?s=40&v=4",
-                "username": "Mahdi-zarei"
-            },
-            {
-                "href": "https://github.com/parhelia512",
-                "avatar": "https://avatars.githubusercontent.com/u/1936243?s=40&v=4",
-                "username": "parhelia512"
-            },
-            {
-                "href": "https://github.com/arm64v8a",
-                "avatar": "https://avatars.githubusercontent.com/u/48624112?s=40&v=4",
-                "username": "arm64v8a"
-            },
-            {
-                "href": "https://github.com/CodeFreer",
-                "avatar": "https://avatars.githubusercontent.com/u/67214447?s=40&v=4",
-                "username": "CodeFreer"
-            },
-            {
-                "href": "https://github.com/0-Kutya-0",
-                "avatar": "https://avatars.githubusercontent.com/u/85317162?s=40&v=4",
-                "username": "0-Kutya-0"
-            }
-        ]
-    },
-    {
-        "author": "cloudflare",
-        "name": "workerd",
-        "avatar": "https://github.com/cloudflare.png",
-        "sponsor": null,
-        "url": "https://github.com/cloudflare/workerd",
-        "description": "The JavaScript / Wasm runtime that powers Cloudflare Workers",
-        "language": "C++",
-        "languageColor": "#f34b7d",
-        "stars": 9750,
-        "fork": 869,
-        "currentPeriodStars": 396,
-        "builtBy": [
-            {
-                "href": "https://github.com/jasnell",
-                "avatar": "https://avatars.githubusercontent.com/u/439929?s=40&v=4",
-                "username": "jasnell"
-            },
-            {
-                "href": "https://github.com/kentonv",
-                "avatar": "https://avatars.githubusercontent.com/u/4001805?s=40&v=4",
-                "username": "kentonv"
-            },
-            {
-                "href": "https://github.com/fhanau",
-                "avatar": "https://avatars.githubusercontent.com/u/12156995?s=40&v=4",
-                "username": "fhanau"
-            },
-            {
-                "href": "https://github.com/anonrig",
-                "avatar": "https://avatars.githubusercontent.com/u/1935246?s=40&v=4",
-                "username": "anonrig"
-            },
-            {
-                "href": "https://github.com/danlapid",
-                "avatar": "https://avatars.githubusercontent.com/u/15655504?s=40&v=4",
-                "username": "danlapid"
-            }
-        ]
-    },
-    {
         "author": "FreeCAD",
         "name": "FreeCAD",
         "avatar": "https://github.com/FreeCAD.png",
@@ -488,9 +248,9 @@
         "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 36434,
-        "fork": 6559,
-        "currentPeriodStars": 439,
+        "stars": 36456,
+        "fork": 6564,
+        "currentPeriodStars": 433,
         "builtBy": [
             {
                 "href": "https://github.com/wwmayer",
@@ -520,122 +280,322 @@
         ]
     },
     {
-        "author": "TokisanGames",
-        "name": "Terrain3D",
-        "avatar": "https://github.com/TokisanGames.png",
-        "sponsor": "https://github.com/sponsors/TokisanGames",
-        "url": "https://github.com/TokisanGames/Terrain3D",
-        "description": "A high performance, editable terrain system for Godot 4.",
-        "language": "C++",
-        "languageColor": "#f34b7d",
-        "stars": 5180,
-        "fork": 430,
-        "currentPeriodStars": 160,
-        "builtBy": [
-            {
-                "href": "https://github.com/TokisanGames",
-                "avatar": "https://avatars.githubusercontent.com/u/632766?s=40&v=4",
-                "username": "TokisanGames"
-            },
-            {
-                "href": "https://github.com/Xtarsia",
-                "avatar": "https://avatars.githubusercontent.com/u/69606701?s=40&v=4",
-                "username": "Xtarsia"
-            },
-            {
-                "href": "https://github.com/aidandavey",
-                "avatar": "https://avatars.githubusercontent.com/u/71520018?s=40&v=4",
-                "username": "aidandavey"
-            },
-            {
-                "href": "https://github.com/tcoxon",
-                "avatar": "https://avatars.githubusercontent.com/u/165720?s=40&v=4",
-                "username": "tcoxon"
-            },
-            {
-                "href": "https://github.com/outobugi",
-                "avatar": "https://avatars.githubusercontent.com/u/48716911?s=40&v=4",
-                "username": "outobugi"
-            }
-        ]
-    },
-    {
-        "author": "duckdb",
-        "name": "duckdb",
-        "avatar": "https://github.com/duckdb.png",
+        "author": "ggml-org",
+        "name": "llama.cpp",
+        "avatar": "https://github.com/ggml-org.png",
         "sponsor": null,
-        "url": "https://github.com/duckdb/duckdb",
-        "description": "DuckDB is a high-performance analytical database system",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "description": "LLM inference in C/C++",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 43970,
-        "fork": 4293,
-        "currentPeriodStars": 315,
+        "stars": 138766,
+        "fork": 27017,
+        "currentPeriodStars": 1714,
         "builtBy": [
             {
-                "href": "https://github.com/Mytherin",
-                "avatar": "https://avatars.githubusercontent.com/u/3978469?s=40&v=4",
-                "username": "Mytherin"
+                "href": "https://github.com/ggerganov",
+                "avatar": "https://avatars.githubusercontent.com/u/1991296?s=40&v=4",
+                "username": "ggerganov"
             },
             {
-                "href": "https://github.com/Tishj",
-                "avatar": "https://avatars.githubusercontent.com/u/17162323?s=40&v=4",
-                "username": "Tishj"
+                "href": "https://github.com/ngxson",
+                "avatar": "https://avatars.githubusercontent.com/u/7702203?s=40&v=4",
+                "username": "ngxson"
             },
             {
-                "href": "https://github.com/pdet",
-                "avatar": "https://avatars.githubusercontent.com/u/7377477?s=40&v=4",
-                "username": "pdet"
+                "href": "https://github.com/CISC",
+                "avatar": "https://avatars.githubusercontent.com/u/1629204?s=40&v=4",
+                "username": "CISC"
             },
             {
-                "href": "https://github.com/hannes",
-                "avatar": "https://avatars.githubusercontent.com/u/227792?s=40&v=4",
-                "username": "hannes"
+                "href": "https://github.com/JohannesGaessler",
+                "avatar": "https://avatars.githubusercontent.com/u/18492268?s=40&v=4",
+                "username": "JohannesGaessler"
             },
             {
-                "href": "https://github.com/lnkuiper",
-                "avatar": "https://avatars.githubusercontent.com/u/14329666?s=40&v=4",
-                "username": "lnkuiper"
+                "href": "https://github.com/slaren",
+                "avatar": "https://avatars.githubusercontent.com/u/2141330?s=40&v=4",
+                "username": "slaren"
             }
         ]
     },
     {
-        "author": "f3d-app",
-        "name": "f3d",
-        "avatar": "https://github.com/f3d-app.png",
-        "sponsor": "https://github.com/sponsors/f3d-app",
-        "url": "https://github.com/f3d-app/f3d",
-        "description": "Fast and minimalist 3D viewer.",
+        "author": "dragonflydb",
+        "name": "dragonfly",
+        "avatar": "https://github.com/dragonflydb.png",
+        "sponsor": null,
+        "url": "https://github.com/dragonflydb/dragonfly",
+        "description": "A modern replacement for Redis and Memcached",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 5176,
-        "fork": 513,
-        "currentPeriodStars": 49,
+        "stars": 32090,
+        "fork": 1308,
+        "currentPeriodStars": 93,
         "builtBy": [
             {
-                "href": "https://github.com/mwestphal",
-                "avatar": "https://avatars.githubusercontent.com/u/3129530?s=40&v=4",
-                "username": "mwestphal"
+                "href": "https://github.com/romange",
+                "avatar": "https://avatars.githubusercontent.com/u/3674760?s=40&v=4",
+                "username": "romange"
             },
             {
-                "href": "https://github.com/Meakk",
-                "avatar": "https://avatars.githubusercontent.com/u/6069752?s=40&v=4",
-                "username": "Meakk"
+                "href": "https://github.com/dranikpg",
+                "avatar": "https://avatars.githubusercontent.com/u/20553775?s=40&v=4",
+                "username": "dranikpg"
             },
             {
-                "href": "https://github.com/snoyer",
-                "avatar": "https://avatars.githubusercontent.com/u/489715?s=40&v=4",
-                "username": "snoyer"
+                "href": "https://github.com/kostasrim",
+                "avatar": "https://avatars.githubusercontent.com/u/11015979?s=40&v=4",
+                "username": "kostasrim"
             },
             {
-                "href": "https://github.com/noclone",
-                "avatar": "https://avatars.githubusercontent.com/u/32986630?s=40&v=4",
-                "username": "noclone"
+                "href": "https://github.com/vyavdoshenko",
+                "avatar": "https://avatars.githubusercontent.com/u/41993419?s=40&v=4",
+                "username": "vyavdoshenko"
+            },
+            {
+                "href": "https://github.com/BorysTheDev",
+                "avatar": "https://avatars.githubusercontent.com/u/4264450?s=40&v=4",
+                "username": "BorysTheDev"
+            }
+        ]
+    },
+    {
+        "author": "zeux",
+        "name": "meshoptimizer",
+        "avatar": "https://github.com/zeux.png",
+        "sponsor": null,
+        "url": "https://github.com/zeux/meshoptimizer",
+        "description": "Mesh optimization library that makes meshes smaller and faster to render",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 9457,
+        "fork": 833,
+        "currentPeriodStars": 378,
+        "builtBy": [
+            {
+                "href": "https://github.com/zeux",
+                "avatar": "https://avatars.githubusercontent.com/u/1106629?s=40&v=4",
+                "username": "zeux"
+            },
+            {
+                "href": "https://github.com/mosra",
+                "avatar": "https://avatars.githubusercontent.com/u/344828?s=40&v=4",
+                "username": "mosra"
+            },
+            {
+                "href": "https://github.com/corporateshark",
+                "avatar": "https://avatars.githubusercontent.com/u/2510143?s=40&v=4",
+                "username": "corporateshark"
+            },
+            {
+                "href": "https://github.com/dtrebilco",
+                "avatar": "https://avatars.githubusercontent.com/u/7506147?s=40&v=4",
+                "username": "dtrebilco"
+            },
+            {
+                "href": "https://github.com/l0calh05t",
+                "avatar": "https://avatars.githubusercontent.com/u/1749069?s=40&v=4",
+                "username": "l0calh05t"
+            }
+        ]
+    },
+    {
+        "author": "Helldez",
+        "name": "BigMoeOnEdge",
+        "avatar": "https://github.com/Helldez.png",
+        "sponsor": null,
+        "url": "https://github.com/Helldez/BigMoeOnEdge",
+        "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 1537,
+        "fork": 155,
+        "currentPeriodStars": 190,
+        "builtBy": [
+            {
+                "href": "https://github.com/Helldez",
+                "avatar": "https://avatars.githubusercontent.com/u/74499579?s=40&v=4",
+                "username": "Helldez"
+            },
+            {
+                "href": "https://github.com/gjjkbssg",
+                "avatar": "https://avatars.githubusercontent.com/u/74439300?s=40&v=4",
+                "username": "gjjkbssg"
+            },
+            {
+                "href": "https://github.com/pt7777",
+                "avatar": "https://avatars.githubusercontent.com/u/118309133?s=40&v=4",
+                "username": "pt7777"
             },
             {
                 "href": "https://github.com/apps/dependabot",
                 "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
                 "username": "apps/dependabot"
+            },
+            {
+                "href": "https://github.com/Kishlay-notabot",
+                "avatar": "https://avatars.githubusercontent.com/u/67735128?s=40&v=4",
+                "username": "Kishlay-notabot"
+            }
+        ]
+    },
+    {
+        "author": "jrouwe",
+        "name": "JoltPhysics",
+        "avatar": "https://github.com/jrouwe.png",
+        "sponsor": null,
+        "url": "https://github.com/jrouwe/JoltPhysics",
+        "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 13060,
+        "fork": 1158,
+        "currentPeriodStars": 300,
+        "builtBy": [
+            {
+                "href": "https://github.com/jrouwe",
+                "avatar": "https://avatars.githubusercontent.com/u/1621693?s=40&v=4",
+                "username": "jrouwe"
+            },
+            {
+                "href": "https://github.com/mihe",
+                "avatar": "https://avatars.githubusercontent.com/u/4884246?s=40&v=4",
+                "username": "mihe"
+            },
+            {
+                "href": "https://github.com/apps/dependabot",
+                "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+                "username": "apps/dependabot"
+            },
+            {
+                "href": "https://github.com/stephengold",
+                "avatar": "https://avatars.githubusercontent.com/u/2287609?s=40&v=4",
+                "username": "stephengold"
+            },
+            {
+                "href": "https://github.com/SirLynix",
+                "avatar": "https://avatars.githubusercontent.com/u/3002461?s=40&v=4",
+                "username": "SirLynix"
+            }
+        ]
+    },
+    {
+        "author": "official-stockfish",
+        "name": "Stockfish",
+        "avatar": "https://github.com/official-stockfish.png",
+        "sponsor": null,
+        "url": "https://github.com/official-stockfish/Stockfish",
+        "description": "A free and strong UCI chess engine",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 17717,
+        "fork": 3246,
+        "currentPeriodStars": 130,
+        "builtBy": [
+            {
+                "href": "https://github.com/mcostalba",
+                "avatar": "https://avatars.githubusercontent.com/u/1099265?s=40&v=4",
+                "username": "mcostalba"
+            },
+            {
+                "href": "https://github.com/vondele",
+                "avatar": "https://avatars.githubusercontent.com/u/4202567?s=40&v=4",
+                "username": "vondele"
+            },
+            {
+                "href": "https://github.com/FauziAkram",
+                "avatar": "https://avatars.githubusercontent.com/u/11150271?s=40&v=4",
+                "username": "FauziAkram"
+            },
+            {
+                "href": "https://github.com/snicolet",
+                "avatar": "https://avatars.githubusercontent.com/u/6761856?s=40&v=4",
+                "username": "snicolet"
+            },
+            {
+                "href": "https://github.com/Disservin",
+                "avatar": "https://avatars.githubusercontent.com/u/45608332?s=40&v=4",
+                "username": "Disservin"
+            }
+        ]
+    },
+    {
+        "author": "hrydgard",
+        "name": "ppsspp",
+        "avatar": "https://github.com/hrydgard.png",
+        "sponsor": null,
+        "url": "https://github.com/hrydgard/ppsspp",
+        "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord athttps://discord.gg/5NJB6dDor just send pull requests / issues.",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 15167,
+        "fork": 2858,
+        "currentPeriodStars": 125,
+        "builtBy": [
+            {
+                "href": "https://github.com/hrydgard",
+                "avatar": "https://avatars.githubusercontent.com/u/130929?s=40&v=4",
+                "username": "hrydgard"
+            },
+            {
+                "href": "https://github.com/unknownbrackets",
+                "avatar": "https://avatars.githubusercontent.com/u/191233?s=40&v=4",
+                "username": "unknownbrackets"
+            },
+            {
+                "href": "https://github.com/claude",
+                "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+                "username": "claude"
+            },
+            {
+                "href": "https://github.com/xsacha",
+                "avatar": "https://avatars.githubusercontent.com/u/61218?s=40&v=4",
+                "username": "xsacha"
+            },
+            {
+                "href": "https://github.com/thedax",
+                "avatar": "https://avatars.githubusercontent.com/u/4482745?s=40&v=4",
+                "username": "thedax"
+            }
+        ]
+    },
+    {
+        "author": "lemonade-sdk",
+        "name": "lemonade",
+        "avatar": "https://github.com/lemonade-sdk.png",
+        "sponsor": null,
+        "url": "https://github.com/lemonade-sdk/lemonade",
+        "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord:https://discord.gg/5xXzkMu8Zk",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 6409,
+        "fork": 604,
+        "currentPeriodStars": 80,
+        "builtBy": [
+            {
+                "href": "https://github.com/jeremyfowers",
+                "avatar": "https://avatars.githubusercontent.com/u/80718789?s=40&v=4",
+                "username": "jeremyfowers"
+            },
+            {
+                "href": "https://github.com/claude",
+                "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+                "username": "claude"
+            },
+            {
+                "href": "https://github.com/fl0rianr",
+                "avatar": "https://avatars.githubusercontent.com/u/226492742?s=40&v=4",
+                "username": "fl0rianr"
+            },
+            {
+                "href": "https://github.com/superm1",
+                "avatar": "https://avatars.githubusercontent.com/u/494526?s=40&v=4",
+                "username": "superm1"
+            },
+            {
+                "href": "https://github.com/ramkrishna2910",
+                "avatar": "https://avatars.githubusercontent.com/u/12814146?s=40&v=4",
+                "username": "ramkrishna2910"
             }
         ]
     }
