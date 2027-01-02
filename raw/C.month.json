@@ -8,8 +8,8 @@
         "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 4979,
-        "fork": 442,
+        "stars": 5012,
+        "fork": 448,
         "currentPeriodStars": 3311,
         "builtBy": [
             {
@@ -48,8 +48,8 @@
         "description": "Display and control your Android device",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 159987,
-        "fork": 14637,
+        "stars": 160025,
+        "fork": 14641,
         "currentPeriodStars": 3926,
         "builtBy": [
             {
@@ -88,8 +88,8 @@
         "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 25490,
-        "fork": 2495,
+        "stars": 25503,
+        "fork": 2498,
         "currentPeriodStars": 1020,
         "builtBy": [
             {
@@ -120,86 +120,6 @@
         ]
     },
     {
-        "author": "libsdl-org",
-        "name": "SDL",
-        "avatar": "https://github.com/libsdl-org.png",
-        "sponsor": null,
-        "url": "https://github.com/libsdl-org/SDL",
-        "description": "Simple DirectMedia Layer",
-        "language": "C",
-        "languageColor": "#555555",
-        "stars": 17351,
-        "fork": 3292,
-        "currentPeriodStars": 288,
-        "builtBy": [
-            {
-                "href": "https://github.com/slouken",
-                "avatar": "https://avatars.githubusercontent.com/u/2100061?s=40&v=4",
-                "username": "slouken"
-            },
-            {
-                "href": "https://github.com/icculus",
-                "avatar": "https://avatars.githubusercontent.com/u/673562?s=40&v=4",
-                "username": "icculus"
-            },
-            {
-                "href": "https://github.com/madebr",
-                "avatar": "https://avatars.githubusercontent.com/u/4138939?s=40&v=4",
-                "username": "madebr"
-            },
-            {
-                "href": "https://github.com/sezero",
-                "avatar": "https://avatars.githubusercontent.com/u/4222725?s=40&v=4",
-                "username": "sezero"
-            },
-            {
-                "href": "https://github.com/SDLWikiBot",
-                "avatar": "https://avatars.githubusercontent.com/u/79332339?s=40&v=4",
-                "username": "SDLWikiBot"
-            }
-        ]
-    },
-    {
-        "author": "valkey-io",
-        "name": "valkey",
-        "avatar": "https://github.com/valkey-io.png",
-        "sponsor": null,
-        "url": "https://github.com/valkey-io/valkey",
-        "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
-        "language": "C",
-        "languageColor": "#555555",
-        "stars": 28217,
-        "fork": 1662,
-        "currentPeriodStars": 419,
-        "builtBy": [
-            {
-                "href": "https://github.com/antirez",
-                "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-                "username": "antirez"
-            },
-            {
-                "href": "https://github.com/enjoy-binbin",
-                "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
-                "username": "enjoy-binbin"
-            },
-            {
-                "href": "https://github.com/oranagra",
-                "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
-                "username": "oranagra"
-            },
-            {
-                "href": "https://github.com/pietern",
-                "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
-                "username": "pietern"
-            },
-            {
-                "href": "https://github.com/madolson",
-                "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
-                "username": "madolson"
-            }
-        ]
-    },
-    {
         "author": "ESPARGOS",
         "name": "esp-sdr",
         "avatar": "https://github.com/ESPARGOS.png",
@@ -208,8 +128,8 @@
         "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 2322,
-        "fork": 362,
+        "stars": 2340,
+        "fork": 363,
         "currentPeriodStars": 912,
         "builtBy": [
             {
@@ -240,6 +160,46 @@
         ]
     },
     {
+        "author": "valkey-io",
+        "name": "valkey",
+        "avatar": "https://github.com/valkey-io.png",
+        "sponsor": null,
+        "url": "https://github.com/valkey-io/valkey",
+        "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+        "language": "C",
+        "languageColor": "#555555",
+        "stars": 28219,
+        "fork": 1666,
+        "currentPeriodStars": 419,
+        "builtBy": [
+            {
+                "href": "https://github.com/antirez",
+                "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
+                "username": "antirez"
+            },
+            {
+                "href": "https://github.com/enjoy-binbin",
+                "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
+                "username": "enjoy-binbin"
+            },
+            {
+                "href": "https://github.com/oranagra",
+                "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
+                "username": "oranagra"
+            },
+            {
+                "href": "https://github.com/pietern",
+                "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
+                "username": "pietern"
+            },
+            {
+                "href": "https://github.com/madolson",
+                "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
+                "username": "madolson"
+            }
+        ]
+    },
+    {
         "author": "VirtualBox",
         "name": "virtualbox",
         "avatar": "https://github.com/VirtualBox.png",
@@ -248,7 +208,7 @@
         "description": "Source code for Oracle VirtualBox",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 1790,
+        "stars": 1791,
         "fork": 451,
         "currentPeriodStars": 274,
         "builtBy": [
@@ -288,7 +248,7 @@
         "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 931,
+        "stars": 934,
         "fork": 131,
         "currentPeriodStars": 382,
         "builtBy": [
@@ -320,6 +280,46 @@
         ]
     },
     {
+        "author": "openwrt",
+        "name": "openwrt",
+        "avatar": "https://github.com/openwrt.png",
+        "sponsor": null,
+        "url": "https://github.com/openwrt/openwrt",
+        "description": "This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+        "language": "C",
+        "languageColor": "#555555",
+        "stars": 30024,
+        "fork": 13906,
+        "currentPeriodStars": 645,
+        "builtBy": [
+            {
+                "href": "https://github.com/juhosg",
+                "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
+                "username": "juhosg"
+            },
+            {
+                "href": "https://github.com/nbd168",
+                "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
+                "username": "nbd168"
+            },
+            {
+                "href": "https://github.com/ffainelli",
+                "avatar": "https://avatars.githubusercontent.com/u/1110044?s=40&v=4",
+                "username": "ffainelli"
+            },
+            {
+                "href": "https://github.com/hauke",
+                "avatar": "https://avatars.githubusercontent.com/u/78494?s=40&v=4",
+                "username": "hauke"
+            },
+            {
+                "href": "https://github.com/jow-",
+                "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
+                "username": "jow-"
+            }
+        ]
+    },
+    {
         "author": "microsoft",
         "name": "PowerToys",
         "avatar": "https://github.com/microsoft.png",
@@ -328,7 +328,7 @@
         "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 143440,
+        "stars": 143453,
         "fork": 8820,
         "currentPeriodStars": 2167,
         "builtBy": [
@@ -368,8 +368,8 @@
         "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 65079,
-        "fork": 28807,
+        "stars": 65089,
+        "fork": 28808,
         "currentPeriodStars": 700,
         "builtBy": [
             {
@@ -400,46 +400,6 @@
         ]
     },
     {
-        "author": "openwrt",
-        "name": "openwrt",
-        "avatar": "https://github.com/openwrt.png",
-        "sponsor": null,
-        "url": "https://github.com/openwrt/openwrt",
-        "description": "This repository is a mirror ofhttps://git.openwrt.org/openwrt/openwrt.gitIt is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-        "language": "C",
-        "languageColor": "#555555",
-        "stars": 30019,
-        "fork": 13896,
-        "currentPeriodStars": 645,
-        "builtBy": [
-            {
-                "href": "https://github.com/juhosg",
-                "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
-                "username": "juhosg"
-            },
-            {
-                "href": "https://github.com/nbd168",
-                "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
-                "username": "nbd168"
-            },
-            {
-                "href": "https://github.com/ffainelli",
-                "avatar": "https://avatars.githubusercontent.com/u/1110044?s=40&v=4",
-                "username": "ffainelli"
-            },
-            {
-                "href": "https://github.com/hauke",
-                "avatar": "https://avatars.githubusercontent.com/u/78494?s=40&v=4",
-                "username": "hauke"
-            },
-            {
-                "href": "https://github.com/jow-",
-                "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
-                "username": "jow-"
-            }
-        ]
-    },
-    {
         "author": "tr4m0ryp",
         "name": "tr4mpass",
         "avatar": "https://github.com/tr4m0ryp.png",
@@ -448,8 +408,8 @@
         "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 2152,
-        "fork": 533,
+        "stars": 2158,
+        "fork": 532,
         "currentPeriodStars": 550,
         "builtBy": [
             {
@@ -475,46 +435,6 @@
         ]
     },
     {
-        "author": "libuv",
-        "name": "libuv",
-        "avatar": "https://github.com/libuv.png",
-        "sponsor": null,
-        "url": "https://github.com/libuv/libuv",
-        "description": "Cross-platform asynchronous I/O",
-        "language": "C",
-        "languageColor": "#555555",
-        "stars": 27427,
-        "fork": 4073,
-        "currentPeriodStars": 87,
-        "builtBy": [
-            {
-                "href": "https://github.com/bnoordhuis",
-                "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
-                "username": "bnoordhuis"
-            },
-            {
-                "href": "https://github.com/piscisaureus",
-                "avatar": "https://avatars.githubusercontent.com/u/218257?s=40&v=4",
-                "username": "piscisaureus"
-            },
-            {
-                "href": "https://github.com/saghul",
-                "avatar": "https://avatars.githubusercontent.com/u/317464?s=40&v=4",
-                "username": "saghul"
-            },
-            {
-                "href": "https://github.com/ry",
-                "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
-                "username": "ry"
-            },
-            {
-                "href": "https://github.com/cjihrig",
-                "avatar": "https://avatars.githubusercontent.com/u/2512748?s=40&v=4",
-                "username": "cjihrig"
-            }
-        ]
-    },
-    {
         "author": "HandBrake",
         "name": "HandBrake",
         "avatar": "https://github.com/HandBrake.png",
@@ -523,8 +443,8 @@
         "description": "HandBrake's development repository",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 25733,
-        "fork": 1822,
+        "stars": 25742,
+        "fork": 1823,
         "currentPeriodStars": 571,
         "builtBy": [
             {
@@ -551,6 +471,86 @@
                 "href": "https://github.com/jbrjake",
                 "avatar": "https://avatars.githubusercontent.com/u/374913?s=40&v=4",
                 "username": "jbrjake"
+            }
+        ]
+    },
+    {
+        "author": "openssh",
+        "name": "openssh-portable",
+        "avatar": "https://github.com/openssh.png",
+        "sponsor": null,
+        "url": "https://github.com/openssh/openssh-portable",
+        "description": "Portable OpenSSH",
+        "language": "C",
+        "languageColor": "#555555",
+        "stars": 4285,
+        "fork": 2293,
+        "currentPeriodStars": 169,
+        "builtBy": [
+            {
+                "href": "https://github.com/djmdjm",
+                "avatar": "https://avatars.githubusercontent.com/u/170281?s=40&v=4",
+                "username": "djmdjm"
+            },
+            {
+                "href": "https://github.com/daztucker",
+                "avatar": "https://avatars.githubusercontent.com/u/4781274?s=40&v=4",
+                "username": "daztucker"
+            },
+            {
+                "href": "https://github.com/mfriedl",
+                "avatar": "https://avatars.githubusercontent.com/u/270802?s=40&v=4",
+                "username": "mfriedl"
+            },
+            {
+                "href": "https://github.com/jonathangray",
+                "avatar": "https://avatars.githubusercontent.com/u/1737583?s=40&v=4",
+                "username": "jonathangray"
+            },
+            {
+                "href": "https://github.com/botovq",
+                "avatar": "https://avatars.githubusercontent.com/u/11229187?s=40&v=4",
+                "username": "botovq"
+            }
+        ]
+    },
+    {
+        "author": "meta",
+        "name": "muse-gadget-sdk",
+        "avatar": "https://github.com/meta.png",
+        "sponsor": null,
+        "url": "https://github.com/meta/muse-gadget-sdk",
+        "description": "Open source SDK to build Muse gadgets",
+        "language": "C",
+        "languageColor": "#555555",
+        "stars": 3650,
+        "fork": 924,
+        "currentPeriodStars": 699,
+        "builtBy": [
+            {
+                "href": "https://github.com/anantn",
+                "avatar": "https://avatars.githubusercontent.com/u/37190?s=40&v=4",
+                "username": "anantn"
+            },
+            {
+                "href": "https://github.com/jerpay-meta",
+                "avatar": "https://avatars.githubusercontent.com/u/333577952?s=40&v=4",
+                "username": "jerpay-meta"
+            },
+            {
+                "href": "https://github.com/claude",
+                "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+                "username": "claude"
+            },
+            {
+                "href": "https://github.com/shaeberling",
+                "avatar": "https://avatars.githubusercontent.com/u/556530?s=40&v=4",
+                "username": "shaeberling"
+            },
+            {
+                "href": "https://github.com/nozomugit",
+                "avatar": "https://avatars.githubusercontent.com/u/188819057?s=40&v=4",
+                "username": "nozomugit"
             }
         ]
     }
